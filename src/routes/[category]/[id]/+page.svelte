@@ -2,6 +2,7 @@
 	import { generate } from '$lib/generate.js';
 	import { categoryToSlug } from '$lib/utils.js';
 	import type { GeneratorVariant } from '$lib/types.js';
+	import { base } from '$app/paths';
 
 	let { data } = $props();
 
@@ -42,7 +43,7 @@
 </svelte:head>
 
 <nav class="breadcrumb">
-	<a href="/{categoryToSlug(data.generator.category)}">{data.generator.category}</a>
+	<a href="{base}/{categoryToSlug(data.generator.category)}">{data.generator.category}</a>
 	<span>›</span>
 	<span>{data.generator.subcategory}</span>
 </nav>

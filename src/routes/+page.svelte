@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { base } from '$app/paths';
 	let { data } = $props();
 </script>
 
@@ -13,7 +14,7 @@
 
 <div class="category-grid">
 	{#each data.categories as cat}
-		<a href="/{cat.slug}" class="category-card">
+		<a href="{base}/{cat.slug}" class="category-card">
 			<h2>{cat.category}</h2>
 			<span class="count">{cat.count} generator{cat.count === 1 ? '' : 's'}</span>
 		</a>

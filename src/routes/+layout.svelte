@@ -3,6 +3,7 @@
 	import index from '$lib/data/index.json';
 	import { categoryToSlug } from '$lib/utils.js';
 	import { page } from '$app/stores';
+	import { base } from '$app/paths';
 
 	let { children } = $props();
 
@@ -16,7 +17,7 @@
 
 <div class="layout">
 	<header>
-		<a href="/" class="site-title">Realm of Plastic — Name Generators</a>
+		<a href="{base}/" class="site-title">Realm of Plastic — Name Generators</a>
 	</header>
 
 	<div class="content">
@@ -24,8 +25,8 @@
 			<ul>
 				{#each categories as category}
 					{@const slug = categoryToSlug(category)}
-					<li class:active={currentPath.startsWith('/' + slug)}>
-						<a href="/{slug}">{category}</a>
+					<li class:active={currentPath.startsWith(base + '/' + slug)}>
+						<a href="{base}/{slug}">{category}</a>
 					</li>
 				{/each}
 			</ul>

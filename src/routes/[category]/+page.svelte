@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { base } from '$app/paths';
 	let { data } = $props();
 </script>
 
@@ -14,7 +15,7 @@
 		<ul class="generator-list">
 			{#each generators as gen}
 				<li>
-					<a href="/{gen.slug}/{gen.id}">{@html gen.title}</a>
+					<a href="{base}/{gen.slug}/{gen.id}">{@html gen.title}</a>
 				</li>
 			{/each}
 		</ul>
