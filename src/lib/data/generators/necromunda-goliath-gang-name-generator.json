@@ -1,0 +1,121 @@
+{
+  "id": "necromunda-goliath-gang-name-generator",
+  "title": "Necromunda - Goliath Gang Name Generator",
+  "category": "Necromunda",
+  "subcategory": "Gang Generators",
+  "variants": [
+    {
+      "label": "Male",
+      "arrays": {
+        "name1": [
+          "Foundry",
+          "Furnace",
+          "Metal",
+          "Iron",
+          "Steel",
+          "Irontree",
+          "Twisted",
+          "Unchained",
+          "Raging",
+          "Psycho",
+          "Molten",
+          "Crucible",
+          "Shakeout",
+          "Massive",
+          "Pounding",
+          "Steelcap",
+          "Industrial",
+          "Mezzanine",
+          "Dozer",
+          "Wild",
+          "Mohawk",
+          "Broadneck",
+          "Smackdown"
+        ],
+        "name2": [
+          "Iron",
+          "Steel",
+          "Chem",
+          "Scrap",
+          "Rust",
+          "Smog",
+          "Dross",
+          "Slag"
+        ],
+        "name3": [
+          "fall",
+          "haul",
+          "stack",
+          "belt",
+          "town",
+          "dump",
+          "plant",
+          "yard",
+          "forge",
+          "works",
+          "sump",
+          "pit",
+          "jaw"
+        ],
+        "name4": [
+          "Bulls",
+          "Cleavers",
+          "Kings",
+          "Lords",
+          "Reavers",
+          "Crushers",
+          "Killers",
+          "Girders",
+          "Hulks",
+          "Jackers",
+          "Renderizers",
+          "Krumpers",
+          "Berserkers",
+          "Crew",
+          "Grunts",
+          "Beef",
+          "Stubbers",
+          "Grinders",
+          "Smelters",
+          "Pulverisers",
+          "Wreckers",
+          "Welders",
+          "Heavies",
+          "Bruisers",
+          "Stompers",
+          "Brawlers",
+          "Maulers",
+          "Riggers",
+          "Bonesnappers",
+          "Skullmashers",
+          "Punks",
+          "Fighters",
+          "Tyrants",
+          "Overseers",
+          "Brotherhood",
+          "Brutes",
+          "Studs",
+          "Scrappers",
+          "Knuckles",
+          "Fists",
+          "Warriors",
+          "Frenzy",
+          "Boys",
+          "Beasts",
+          "Dogs",
+          "Loaders",
+          "Juicers"
+        ]
+      },
+      "outputs": [
+        {
+          "label": "Name",
+          "branches": [
+            "The {name1} {name4}"
+          ]
+        }
+      ]
+    }
+  ],
+  "hasVariantSelect": false
+}

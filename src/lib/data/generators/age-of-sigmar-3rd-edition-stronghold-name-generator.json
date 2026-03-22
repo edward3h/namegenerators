@@ -1,0 +1,237 @@
+{
+  "id": "age-of-sigmar-3rd-edition-stronghold-name-generator",
+  "title": "Age of Sigmar: Stronghold Name Generator",
+  "category": "Age of Sigmar",
+  "subcategory": "Other Generators",
+  "variants": [
+    {
+      "label": "Option 1",
+      "arrays": {},
+      "outputs": [
+        {
+          "label": "Name",
+          "branches": [
+            "{name1} {name4}"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Option 2",
+      "arrays": {},
+      "outputs": [
+        {
+          "label": "Name",
+          "branches": [
+            "{name1} {name4}"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Option 3",
+      "arrays": {},
+      "outputs": [
+        {
+          "label": "Name",
+          "branches": [
+            "{name1} {name4}"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Option 4",
+      "arrays": {},
+      "outputs": [
+        {
+          "label": "Name",
+          "branches": [
+            "{name1} {name4}"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Option 5",
+      "arrays": {},
+      "outputs": [
+        {
+          "label": "Name",
+          "branches": [
+            "{name1} {name4}"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Option 6",
+      "arrays": {},
+      "outputs": [
+        {
+          "label": "Name",
+          "branches": [
+            "{name1} {name4}"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Option 7",
+      "arrays": {},
+      "outputs": [
+        {
+          "label": "Name",
+          "branches": [
+            "{name1} {name4}"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Option 8",
+      "arrays": {},
+      "outputs": [
+        {
+          "label": "Name",
+          "branches": [
+            "{name1} {name4}"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Option 9",
+      "arrays": {},
+      "outputs": [
+        {
+          "label": "Name",
+          "branches": [
+            "{name1} {name4}"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Option 10",
+      "arrays": {},
+      "outputs": [
+        {
+          "label": "Name",
+          "branches": [
+            "{name1} {name4}"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Option 11",
+      "arrays": {},
+      "outputs": [
+        {
+          "label": "Name",
+          "branches": [
+            "{name1} {name4}"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Option 12",
+      "arrays": {},
+      "outputs": [
+        {
+          "label": "Name",
+          "branches": [
+            "{name1} {name4}"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Option 13",
+      "arrays": {},
+      "outputs": [
+        {
+          "label": "Name",
+          "branches": [
+            "{name1} {name4}"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Option 14",
+      "arrays": {},
+      "outputs": [
+        {
+          "label": "Name",
+          "branches": [
+            "{name1} {name4}"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Option 15",
+      "arrays": {},
+      "outputs": [
+        {
+          "label": "Name",
+          "branches": [
+            "{name1} {name4}"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Option 16",
+      "arrays": {},
+      "outputs": [
+        {
+          "label": "Name",
+          "branches": [
+            "{name1} {name4}"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Option 17",
+      "arrays": {},
+      "outputs": [
+        {
+          "label": "Name",
+          "branches": [
+            "{name1} {name4}"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Option 18",
+      "arrays": {},
+      "outputs": [
+        {
+          "label": "Name",
+          "branches": [
+            "{name1} {name4}"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Option 20",
+      "arrays": {},
+      "outputs": [
+        {
+          "label": "Name",
+          "branches": [
+            "{name1} {name4}"
+          ]
+        }
+      ]
+    }
+  ],
+  "hasVariantSelect": true
+}

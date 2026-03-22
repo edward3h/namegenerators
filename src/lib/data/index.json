@@ -1,0 +1,772 @@
+[
+  {
+    "id": "army-clan-name-generator-skaven",
+    "title": "Army &amp; Clan Name Generator - Skaven",
+    "category": "Age of Sigmar",
+    "subcategory": "Army Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "army-name-generator-beasts-of-chaos",
+    "title": "Army Name Generator - Beasts of Chaos",
+    "category": "Age of Sigmar",
+    "subcategory": "Army Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "army-warband-name-generator-blades-of-khorne",
+    "title": "Army Name Generator - Blades of Khorne",
+    "category": "Age of Sigmar",
+    "subcategory": "Army Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "army-name-generator-cities-of-sigmar",
+    "title": "Army Name Generator - Cities of Sigmar",
+    "category": "Age of Sigmar",
+    "subcategory": "Army Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "army-name-generator-disciples-of-tzeentch",
+    "title": "Army Name Generator - Disciples of Tzeentch",
+    "category": "Age of Sigmar",
+    "subcategory": "Army Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "army-name-generator-hedonites-of-slaanesh",
+    "title": "Army Name Generator - Hedonites of Slaanesh",
+    "category": "Age of Sigmar",
+    "subcategory": "Army Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "army-name-generator-idoneth-deepkin",
+    "title": "Army Name Generator - Idoneth Deepkin",
+    "category": "Age of Sigmar",
+    "subcategory": "Army Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "army-name-generator-lumineth-realm-lords",
+    "title": "Army Name Generator - Lumineth Realm-Lords",
+    "category": "Age of Sigmar",
+    "subcategory": "Army Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "army-name-generator-maggotkin-of-nurgle",
+    "title": "Army Name Generator - Maggotkin of Nurgle",
+    "category": "Age of Sigmar",
+    "subcategory": "Army Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "army-name-generator-nighthaunt",
+    "title": "Army Name Generator - Nighthaunt",
+    "category": "Age of Sigmar",
+    "subcategory": "Army Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "army-name-generator-ogor-mawtribes",
+    "title": "Army Name Generator - Ogor Mawtribes",
+    "category": "Age of Sigmar",
+    "subcategory": "Army Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "army-name-generator-seraphon",
+    "title": "Army Name Generator - Seraphon",
+    "category": "Age of Sigmar",
+    "subcategory": "Army Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "warhammer-name-generator-gloomspite-gitz",
+    "title": "Character Name Generator - Gloomspite Gitz",
+    "category": "Age of Sigmar",
+    "subcategory": "Army Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "warhammer-name-generator-fire",
+    "title": "Character Name Generator - Realm of Fire",
+    "category": "Age of Sigmar",
+    "subcategory": "Army Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "warhammer-name-generator-shadow",
+    "title": "Character Name Generator - Realm of Shadow",
+    "category": "Age of Sigmar",
+    "subcategory": "Army Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "warhammer-name-generator-stormcast-eternals",
+    "title": "Character Name Generator - Stormcast Eternals (Warrior Chamber)",
+    "category": "Age of Sigmar",
+    "subcategory": "Army Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "character-name-generator-anvils-of-the-heldenhammer",
+    "title": "Character Name Generator - Anvils of the Heldenhammer",
+    "category": "Age of Sigmar",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "character-name-generator-beasts-of-chaos",
+    "title": "Character Name Generator - Beasts of Chaos",
+    "category": "Age of Sigmar",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "character-name-generator-collegiate-arcane",
+    "title": "Character Name Generator - Collegiate Arcane",
+    "category": "Age of Sigmar",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "character-name-generator-corvus-cabal",
+    "title": "Character Name Generator - Corvus Cabal",
+    "category": "Age of Sigmar",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "character-name-generator-deathrattle-wights",
+    "title": "Character Name Generator - Deathrattle Wights",
+    "category": "Age of Sigmar",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "character-name-generator-dispossessed",
+    "title": "Character Name Generator - Dispossessed",
+    "category": "Age of Sigmar",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "character-name-generator-fyreslayers",
+    "title": "Character Name Generator - Fyreslayers",
+    "category": "Age of Sigmar",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "character-name-generator-har-kuron",
+    "title": "Character Name Generator - Har Kuron",
+    "category": "Age of Sigmar",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "character-name-generator-idoneth-deepkin",
+    "title": "Character Name Generator - Idoneth Deepkin",
+    "category": "Age of Sigmar",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "character-name-generator-ironjawz",
+    "title": "Character Name Generator - Ironjawz",
+    "category": "Age of Sigmar",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "character-name-generator-kharadron-overlords",
+    "title": "Character Name Generator - Kharadron Overlords",
+    "category": "Age of Sigmar",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "character-name-generator-khorne-bloodbound",
+    "title": "Character Name Generator - Khorne Bloodbound",
+    "category": "Age of Sigmar",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "character-name-generator-lumineth-realm-lords",
+    "title": "Character Name Generator - Lumineth Realm-Lords",
+    "category": "Age of Sigmar",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "character-name-generator-nurgle-daemons",
+    "title": "Character Name Generator - Nurgle Daemons",
+    "category": "Age of Sigmar",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "character-name-generator-nurgle-rotbringers",
+    "title": "Character Name Generator - Nurgle Rotbringers",
+    "category": "Age of Sigmar",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "character-name-generator-realm-of-beasts",
+    "title": "Character Name Generator - Realm of Beasts",
+    "category": "Age of Sigmar",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "character-name-generator-seraphon-lizardmen",
+    "title": "Character Name Generator - Seraphon",
+    "category": "Age of Sigmar",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "character-name-generator-slaanesh-hedonites",
+    "title": "Character Name Generator - Slaanesh Hedonites",
+    "category": "Age of Sigmar",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "character-name-generator-sons-of-behemat",
+    "title": "Character Name Generator - Sons of Behemat",
+    "category": "Age of Sigmar",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "character-name-generator-sylvaneth",
+    "title": "Character Name Generator - Sylvaneth",
+    "category": "Age of Sigmar",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "character-name-generator-tzeentch-arcanites",
+    "title": "Character Name Generator - Tzeentch Arcanites",
+    "category": "Age of Sigmar",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "age-of-sigmar-3rd-edition-stronghold-name-generator",
+    "title": "Age of Sigmar: Stronghold Name Generator",
+    "category": "Age of Sigmar",
+    "subcategory": "Other Generators",
+    "hasVariantSelect": true
+  },
+  {
+    "id": "food-drink-generator-aqshy",
+    "title": "Food &amp; Drink Generator - Aqshy",
+    "category": "Age of Sigmar",
+    "subcategory": "Other Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "order-settlement-name-generator-aqshy",
+    "title": "Order Settlement Name Generator - Aqshy",
+    "category": "Age of Sigmar",
+    "subcategory": "Other Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "blood-bowl-team-name-generator",
+    "title": "Blood Bowl Team Name Generator",
+    "category": "Blood Bowl",
+    "subcategory": "Team Generators",
+    "hasVariantSelect": true
+  },
+  {
+    "id": "lord-of-the-rings-character-name-generator-rohan",
+    "title": "Rohan Character Name Generator",
+    "category": "Lord of the Rings",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "necromunda-cawdor-character-name-generator",
+    "title": "Necromunda - Cawdor Character Name Generator",
+    "category": "Necromunda",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "necromunda-goliath-character-name-generator",
+    "title": "Necromunda - Goliath Character Name Generator",
+    "category": "Necromunda",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "necromunda-cawdor-gang-name-generator",
+    "title": "Necromunda - Cawdor Gang Name Generator",
+    "category": "Necromunda",
+    "subcategory": "Gang Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "necromunda-delaque-gang-name-generator",
+    "title": "Necromunda - Delaque Gang Name Generator",
+    "category": "Necromunda",
+    "subcategory": "Gang Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "necromunda-escher-gang-name-generator",
+    "title": "Necromunda - Escher Gang Name Generator",
+    "category": "Necromunda",
+    "subcategory": "Gang Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "necromunda-goliath-gang-name-generator",
+    "title": "Necromunda - Goliath Gang Name Generator",
+    "category": "Necromunda",
+    "subcategory": "Gang Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "necromunda-orlock-gang-name-generator",
+    "title": "Necromunda - Orlock Gang Name Generator",
+    "category": "Necromunda",
+    "subcategory": "Gang Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "necromunda-palanite-enforcers-gang-name-generator",
+    "title": "Necromunda - Palanite Enforcers Gang Name Generator",
+    "category": "Necromunda",
+    "subcategory": "Gang Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "necromunda-van-saar-gang-name-generator",
+    "title": "Necromunda - Van Saar Gang Name Generator",
+    "category": "Necromunda",
+    "subcategory": "Gang Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "bretonnia-character-name-generator-warhammer-fantasy",
+    "title": "Bretonnia Character Name Generator - Warhammer Fantasy",
+    "category": "Other",
+    "subcategory": "Other Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "chaos-dwarfs-character-name-generator-warhammer-fantasy",
+    "title": "Chaos Dwarfs Character Name Generator - Warhammer Fantasy",
+    "category": "Other",
+    "subcategory": "Other Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "character-name-generator-daughters-of-khaine",
+    "title": "Character Name Generator - Daughters of Khaine",
+    "category": "Other",
+    "subcategory": "Other Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "character-name-generator-gutbuster-ogor-mawtribes",
+    "title": "Character Name Generator - Gutbuster Mawtribes",
+    "category": "Other",
+    "subcategory": "Other Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "character-name-generator-iron-golem",
+    "title": "Character Name Generator - Iron Golem",
+    "category": "Other",
+    "subcategory": "Other Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "character-name-generator-scourge-privateers",
+    "title": "Character Name Generator - Scourge Privateers",
+    "category": "Other",
+    "subcategory": "Other Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "diseases-of-the-mortal-realms",
+    "title": "Diseases of the Mortal Realms",
+    "category": "Other",
+    "subcategory": "Other Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "dwarfs-character-name-generator-warhammer-fantasy",
+    "title": "Dwarf Character Name Generator - Warhammer Fantasy",
+    "category": "Other",
+    "subcategory": "Other Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "festivals-of-the-mortal-realms",
+    "title": "Festivals of the Mortal Realms",
+    "category": "Other",
+    "subcategory": "Other Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "forbidden-tomes-of-the-mortal-realms",
+    "title": "Forbidden Tomes of the Mortal Realms",
+    "category": "Other",
+    "subcategory": "Other Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "gnoblars-character-name-generator-warhammer-fantasy",
+    "title": "Gnoblars Character Name Generator - Warhammer Fantasy",
+    "category": "Other",
+    "subcategory": "Other Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "legendary-creatures-of-nurgles-garden",
+    "title": "Legendary Creatures of Nurgle's Garden",
+    "category": "Other",
+    "subcategory": "Other Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "lizardmen-character-name-generator-warhammer-fantasy",
+    "title": "Lizardmen Character Name Generator - Warhammer Fantasy",
+    "category": "Other",
+    "subcategory": "Other Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "orcs-goblins-character-name-generator-warhammer-fantasy",
+    "title": "Orcs &amp; Goblins Character Name Generator - Warhammer Fantasy",
+    "category": "Other",
+    "subcategory": "Other Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "popular-insults-of-the-mortal-realms",
+    "title": "Popular Insults of the Mortal Realms",
+    "category": "Other",
+    "subcategory": "Other Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "popular-meals-of-the-mortal-realms",
+    "title": "Popular Meals of the Mortal Realms",
+    "category": "Other",
+    "subcategory": "Other Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "secret-cults-of-the-mortal-realms",
+    "title": "Secret Cults of the Mortal Realms",
+    "category": "Other",
+    "subcategory": "Other Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "skaven-character-name-generator-warhammer-fantasy",
+    "title": "Skaven Character Name Generator - Warhammer Fantasy",
+    "category": "Other",
+    "subcategory": "Other Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "warriors-of-chaos-army-name-generator-warhammer-fantasy",
+    "title": "Warriors of Chaos Army Name Generator - Warhammer Fantasy",
+    "category": "Other",
+    "subcategory": "Other Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "astra-militarum-imperial-guard-army-name-generator",
+    "title": "Astra Militarum  - Army Name Generator",
+    "category": "Warhammer 40,000",
+    "subcategory": "Army Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "chaos-space-marines-army-name-generator",
+    "title": "Chaos Space Marines  - Warband and Army Name Generator",
+    "category": "Warhammer 40,000",
+    "subcategory": "Army Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "genestealer-cults-army-name-generator",
+    "title": "Genestealer Cults  - Army Name Generator",
+    "category": "Warhammer 40,000",
+    "subcategory": "Army Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "orks-army-name-generator",
+    "title": "Orks - Army Name Generator",
+    "category": "Warhammer 40,000",
+    "subcategory": "Army Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "sisters-of-battle-army-name-generator",
+    "title": "Sisters of Battle  - Army Name Generator",
+    "category": "Warhammer 40,000",
+    "subcategory": "Army Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "tyranids-hive-fleet-army-name-generator",
+    "title": "Tyranids - Army Name Generator",
+    "category": "Warhammer 40,000",
+    "subcategory": "Army Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "40k-hive-city-name-generator",
+    "title": "40K Hive City Name Generator",
+    "category": "Warhammer 40,000",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "adeptus-mechanicus-tech-priest-character-name-generator",
+    "title": "Adeptus Mechanicus - Character Name Generator",
+    "category": "Warhammer 40,000",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "aeronautica-imperialis-ork-ace-pilot-name-generator",
+    "title": "Aeronautica Imperialis  - Ork Ace Name Generator",
+    "category": "Warhammer 40,000",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "black-legion-character-name-generator",
+    "title": "Black Legion - Character Name Generator",
+    "category": "Warhammer 40,000",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "blood-angels-character-name-generator",
+    "title": "Blood Angels - Character Name Generator",
+    "category": "Warhammer 40,000",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "catachan-character-name-generator",
+    "title": "Catachan Jungle Fighters  - Character Name Generator",
+    "category": "Warhammer 40,000",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "chaos-space-marine-character-name-generator",
+    "title": "Chaos Space Marines - Character Name Generator",
+    "category": "Warhammer 40,000",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "craftworld-eldar-aeldari-character-name-generator",
+    "title": "Craftworld Aeldari - Character Name Generator",
+    "category": "Warhammer 40,000",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "dark-angels-character-name-generator",
+    "title": "Dark Angels - Character Name Generator",
+    "category": "Warhammer 40,000",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "death-guard-character-name-generator",
+    "title": "Death Guard - Character Name Generator",
+    "category": "Warhammer 40,000",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "emperors-children-character-name-generator",
+    "title": "Emperor's Children - Character Name Generator",
+    "category": "Warhammer 40,000",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "imperial-citizens-40k-character-name-generator",
+    "title": "Imperial Citizens - Character Name Generator",
+    "category": "Warhammer 40,000",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "imperial-fists-character-name-generator",
+    "title": "Imperial Fists  - Character Name Generator",
+    "category": "Warhammer 40,000",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "imperial-knights-titans-name-generator",
+    "title": "Imperial Knights &amp; Titans - Name Generator",
+    "category": "Warhammer 40,000",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "40k-imperial-ship-name-generator",
+    "title": "Imperial Ship Name Generator - 40K",
+    "category": "Warhammer 40,000",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "40k-inquisitor-character-name-generator",
+    "title": "Inquisition - Character Name Generator",
+    "category": "Warhammer 40,000",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "iron-hands-character-name-generator",
+    "title": "Iron Hands - Character Name Generator",
+    "category": "Warhammer 40,000",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "necrons-character-name-generator",
+    "title": "Necrons - Character Name Generator",
+    "category": "Warhammer 40,000",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "night-lords-character-name-generator",
+    "title": "Night Lords - Character Name Generator",
+    "category": "Warhammer 40,000",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "orks-character-name-generator",
+    "title": "Orks - 40K Character Name Generator",
+    "category": "Warhammer 40,000",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "warhammer-40k-imperial-planet-name-generator",
+    "title": "Planet Name Generator - Warhammer 40K",
+    "category": "Warhammer 40,000",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "raven-guard-character-name-generator",
+    "title": "Raven Guard - Character Name Generator",
+    "category": "Warhammer 40,000",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "salamanders-character-name-generator",
+    "title": "Salamanders - Character Name Generator",
+    "category": "Warhammer 40,000",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "sisters-of-battle-character-name-generator",
+    "title": "Sisters of Battle  - Character Name Generator",
+    "category": "Warhammer 40,000",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "space-marine-chapter-name-generator",
+    "title": "Space Marine Chapter Name Generator",
+    "category": "Warhammer 40,000",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "space-marines-character-name-generator",
+    "title": "Space Marines - Character Name Generator",
+    "category": "Warhammer 40,000",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "space-wolves-character-name-generator",
+    "title": "Space Wolves - Character Name Generator",
+    "category": "Warhammer 40,000",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "tau-empire-character-name-generator",
+    "title": "T'au Empire - Character Name Generator",
+    "category": "Warhammer 40,000",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": true
+  },
+  {
+    "id": "tyranids-character-name-generator",
+    "title": "Tyranids - Character Name Generator",
+    "category": "Warhammer 40,000",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "ultramarines-character-name-generator",
+    "title": "Ultramarines  - Character Name Generator",
+    "category": "Warhammer 40,000",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "white-scars-character-name-generator",
+    "title": "White Scars - Character Name Generator",
+    "category": "Warhammer 40,000",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "cult-name-generator",
+    "title": "Chaos Cult Name Generator",
+    "category": "Warhammer 40,000",
+    "subcategory": "Other Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "warhammer-fantasy-empire-character-name-generator-the-old-world",
+    "title": "Empire Character Name Generator - Warhammer The Old World / Warhammer Fantasy",
+    "category": "Warhammer Fantasy",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  },
+  {
+    "id": "warhammer-fantasy-kislev-character-name-generator-the-old-world",
+    "title": "Kislev Character Name Generator - Warhammer The Old World / Warhammer Fantasy",
+    "category": "Warhammer Fantasy",
+    "subcategory": "Character Generators",
+    "hasVariantSelect": false
+  }
+]
